@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pertemuan 9 - Form 2 (Radio, Select, Checkbox)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-stone-100 px-4 py-8 font-sans text-slate-800">
+  <main class="mx-auto max-w-xl">
+  <h2 class="mb-5 text-2xl font-bold text-emerald-900">Pertemuan 9 - Code 2: Elemen Form Kompleks</h2>
+  <form class="rounded-lg border border-stone-300 bg-white p-5 shadow-sm" action="code2_proses.php" method="post">
+    <div class="mb-4">
+      <label class="mb-1 block font-semibold">Nama Lengkap:</label>
+      <input class="w-full rounded border border-stone-300 px-3 py-2 focus:border-emerald-700 focus:outline-none" type="text" name="nama" required>
+    </div>
+
+    <!-- radio: name sama = satu grup -->
+    <div class="mb-4">
+      <label class="mb-1 block font-semibold">Jenis Kelamin:</label>
+      <label class="mr-3"><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+      <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+    </div>
+
+    <!-- select -->
+    <div class="mb-4">
+      <label class="mb-1 block font-semibold">Program Studi:</label>
+      <select class="w-full rounded border border-stone-300 bg-white px-3 py-2" name="prodi" required>
+        <option value="">-- Pilih Prodi --</option>
+        <option value="Teknik Informatika">Teknik Informatika</option>
+        <option value="Manajemen Informatika">Manajemen Informatika</option>
+        <option value="Teknik Komputer">Teknik Komputer</option>
+      </select>
+    </div>
+
+    <!-- checkbox jamak: pakai [] -->
+    <div class="mb-4">
+      <label class="mb-1 block font-semibold">Hobi (Boleh lebih dari 1):</label>
+      <label class="mr-3"><input type="checkbox" name="hobi[]" value="Coding"> Coding</label>
+      <label class="mr-3"><input type="checkbox" name="hobi[]" value="Gaming"> Gaming</label>
+      <label class="mr-3"><input type="checkbox" name="hobi[]" value="Membaca"> Membaca</label>
+      <label><input type="checkbox" name="hobi[]" value="Olahraga"> Olahraga</label>
+    </div>
+
+    <!-- checkbox tunggal -->
+    <div class="mb-4">
+      <label><input type="checkbox" name="setuju" value="ya"> Saya menyetujui syarat & ketentuan</label>
+    </div>
+
+    <button class="rounded bg-emerald-800 px-4 py-2 font-semibold text-white hover:bg-emerald-900" type="submit">Kirim Data</button>
+  </form>
+  <p class="mt-4"><a class="text-emerald-800 underline hover:text-emerald-950" href="index.php">&larr; Kembali ke Menu Pertemuan 9</a></p>
+  </main>
+</body>
+</html>

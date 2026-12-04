@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pertemuan 9 - Form 1 (GET vs POST)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-stone-100 px-4 py-8 font-sans text-slate-800">
+  <main class="mx-auto max-w-xl">
+  <h2 class="mb-5 text-2xl font-bold text-emerald-900">Pertemuan 9 - Code 1: Form Input Teks (POST)</h2>
+  <form class="space-y-3 rounded-lg border border-stone-300 bg-white p-5 shadow-sm" action="code1_proses.php" method="post">
+    <label class="block font-semibold" for="nama">Nama:</label>
+    <input class="w-full rounded border border-stone-300 px-3 py-2 focus:border-emerald-700 focus:outline-none" type="text" id="nama" name="nama" required>
+
+    <label class="block font-semibold" for="umur">Umur:</label>
+    <input class="w-full rounded border border-stone-300 px-3 py-2 focus:border-emerald-700 focus:outline-none" type="number" id="umur" name="umur" required>
+
+    <label class="block font-semibold" for="email">Email:</label>
+    <input class="w-full rounded border border-stone-300 px-3 py-2 focus:border-emerald-700 focus:outline-none" type="email" id="email" name="email" required>
+
+    <button class="rounded bg-emerald-800 px-4 py-2 font-semibold text-white hover:bg-emerald-900" type="submit">Kirim POST</button>
+  </form>
+
+  <p class="mb-3 text-sm text-slate-600"><small>*Coba juga ubah method="post" menjadi method="get" untuk mengamati parameter muncul di URL.</small></p>
+  <p><a class="text-emerald-800 underline hover:text-emerald-950" href="index.php">&larr; Kembali ke Menu Pertemuan 9</a></p>
+  </main>
+</body>
+</html>
